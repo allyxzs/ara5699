@@ -1,0 +1,33 @@
+{
+ "n": 5699,
+ "name": "Safety Atlas",
+ "function": "trilingual catalog of the 99 ARA 56xx Safety & First Aid (educational) agents with search and theme/role filters",
+ "palette": "#ff5964",
+ "layout": "shield",
+ "port": 56990,
+ "defaults": [
+  99.0,
+  51.0,
+  20.0,
+  5.0
+ ],
+ "result": [
+  48.0,
+  9.6,
+  99.0,
+  51.515151515151516
+ ],
+ "inputs": [
+  "Agents in the catalog",
+  "Agents catalogued with real names",
+  "Agents reviewed per pass",
+  "Review passes planned"
+ ],
+ "outputs": [
+  "Agents still awaiting publication",
+  "Needed per pass",
+  "Projected catalogued",
+  "Catalogued share (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 12 L96 26 V58 q0 34-36 50 q-36-16-36-50 V26 Z\" fill=\"none\" stroke=\"#ff5964\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M60 38 v36 M42 56 h36\" stroke=\"#ff5964\" stroke-width=\"7\" stroke-linecap=\"round\"/></svg>"
+}
